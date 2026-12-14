@@ -64,7 +64,7 @@ Release readiness: **1 of 6 blockers done.**
 | S7 | Leaked-password protection | Setting, Decision | S | todo | |
 | S8 | CI applies all migrations to a fresh database | Code | M | todo | |
 | S9 | Set `GOOGLE_BOOKS_API_KEY` in Vercel | Setting | S | todo | |
-| S10 | Dependency audit in CI, plus Dependabot | Code | S | done | PR_NUM |
+| S10 | Dependency audit in CI, plus Dependabot | Code | S | done | #34 |
 | S11 | Full walkthrough on a real phone, including accessibility | Manual check | S | todo | |
 
 ### Later
@@ -72,7 +72,7 @@ Release readiness: **1 of 6 blockers done.**
 | ID | Item | Type | Effort | Status | PR / notes |
 |---|---|---|---|---|---|
 | L1 | Enforce the Content Security Policy | Code | M | todo | |
-| L2 | Move `shadcn` to devDependencies | Code | S | done | PR_NUM |
+| L2 | Move `shadcn` to devDependencies | Code | S | done | #34 |
 | L3 | Performance advisor fixes (RLS init plans, FK indexes) | Code | S | todo | |
 | L4 | Revoke unneeded default table grants | Code | S | todo | |
 | L5 | Stop syncing unused Supabase secrets to every Vercel environment | Setting | S | todo | |
